@@ -63,23 +63,25 @@ bin/kafka-configs.sh --zookeeper localhost:2181 --describe --entity-name <topic-
 
 ###2.6 Monitoreo
 
-- alt 0. Scripts incluidos en kafka
+- alt A. Scripts incluidos en kafka.
 
-Consultar grupos activos:
-`bin/kafka-consumer-groups.sh --list --zookeeper localhost:2181`
+    Consultar grupos activos:
+    `bin/kafka-consumer-groups.sh --list --zookeeper localhost:2181`
 
-Consultar posición del consumidor:
-`bin/kafka-consumer-groups.sh --describe --group <group_id> --zookeeper localhost:2181`
+    Consultar posición del consumidor:
+    `bin/kafka-consumer-groups.sh --describe --group <group_id> --zookeeper localhost:2181`
 
-- alt 1. Kafka Manager.
+- alt B. [Kafka Manager] (https://github.com/yahoo/kafka-manager).
 
-`git clone https://github.com/yahoo/kafka-manager.git`
-`git fetch origin pull/282/head:0.10.0`
-`git checkout 0.10.0`
+    `git clone https://github.com/yahoo/kafka-manager.git`
+
+    `git fetch origin pull/282/head:0.10.0`
+
+    `git checkout 0.10.0`
 
 
-- alt 2. Kafka Offset Monitor.
-https://quantifind.com/KafkaOffsetMonitor/
+- alt C. [Kafka Offset Monitor](https://quantifind.com/KafkaOffsetMonitor/).
+
 
 
 ##3. API de Productor
