@@ -26,15 +26,30 @@
 ###2.1 Eliminación de tópicos
 - Borrar tópicos (usar `kafka-topics.sh` con la opción `--delete`)
 - Inspeccionar tópicos
-- Borrado manual (borrar en zookeeper usando `zookeeper-shell.sh`, y luego borrar los directorios donde se guardaban los logs de zookeeper y kafka para dicho topico)
+- Borrado manual (borrar en zookeeper usando `zookeeper-shell.sh`, y luego borrar los directorios donde se guardaban los logs de Kafka para dicho topico)
 - Configuración para permitir borrado automático (`delete.topic.enable=true`)
 - Crear y borrar tópico, y ver qué pasa.
 
-###2.2 Políticas de retención
-- Configurar log.retention.bytes=1024, producir mensajes e inspeccionar log
-- Configurar log.retention.minutes=3, producir mensajes y consumir 
+###2.2 Modificación de tópicos (override al servidor)
+- modificar particiones:
+`bin/kafka-topics.sh --zookeeper zk_host:port/chroot --alter --topic <topic_name> --partitions 10`
+-consultar propiedades
+bin/kafka-configs.sh --zookeeper localhost:2181 --describe --entity-name <topic-name> --entity-type topics
+- modificar propiedades 
+`bin/kafka-topics.sh --zookeeper zk_host:port/chroot --alter --topic <topic_name> --config x=y` o
+`bin/kafka-configs.sh --zookeeper localhost:2181 --alter --entity-name <topic-name> --entity-type topics --add-config retention.ms=120000`
+- eliminar propiedades
+`bin/kafka-topics.sh --zookeeper zk_host:port/chroot --alter --topic <topic_name> --delete-config x`
 
-###2.3 Balanceo del liderazgo
+###2.3 Políticas de retención
+- Crear y configurar tópico A con `retention.bytes=150` 
+- Crear y configurar tópico B con `retention.ms=120000`
+- Crear y configurar tópico C con ambas opciones
+- Configurar además `log.retention.check.interval.ms=30000` (para todos los tópicos, puede ser a nivel del broker)
+- Reiniciar broker con nueva configuración
+- Producir y consumir mensajes a los tres tópicos. En paralelo, inspeccionar log de cada tópico (en `/tmp/kafka-logs/` y ver qué ocurre)
+
+###2.4 Balanceo del liderazgo
 - Crear 5 brokers (tmux)
 - Crear 2 tópicos, con 10 particiones c/u, factor de replicación 4. 
 - Inspeccionar el liderazgo
@@ -42,11 +57,6 @@
 - Levantar el broker bajado e inspeccionar el liderazgo
 - Ejecutar `kafka-preferred-replica-election.sh` e inspeccionar el liderazgo ¿Qué conclusiones pueden sacar?
 - Repetir el ejercicio configurando 'auto.leader.rebalance.enable' en la configuración del broker.
-
-###2.4 Modificación de tópicos
-- como definir propiedades por tópico. 
--modificarlas
-- como eliminarlas. 
 
 ###2.5 Modificar cluster
 - Aumento de particiones 
