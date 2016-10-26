@@ -9,7 +9,6 @@
 - Producir mensajes a X (usar `kafka-console-producer.sh`)
 - Consumir mensajes desde X (usar `kafka-console-consumer.sh`)
 - Consumir desde el comienzo de X (`--from-beginning`)
-
 - Producir mensajes a tópico Y (sin crearlo anteriormente) ¿Qué ocurre?
 - Inspeccionar tópicos (usar `kafka-topics.sh` con la opción `--describe` o `--list`)
 - Configurar `auto.create.topics.enable=false` en las propiedades del broker
