@@ -88,7 +88,7 @@ bin/kafka-configs.sh --zookeeper localhost:2181 --describe --entity-name <topic-
 - Ejecutar productor fire-and-forget y `kakfa-console-consumer.sh`
 - Ejecutar con broker abajo
 - Repetir prueba con productor síncrono.
-- Repetir prueba con configración de acks=0 y acks=all
+- Repetir prueba con configración de `acks=0` y `acks=all`
 - Ejecutar productor con multiples particiones (tmux)
 - Prueba con skew de datos
 - Prueba con serialización
