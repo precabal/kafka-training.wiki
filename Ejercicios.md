@@ -84,18 +84,24 @@ bin/kafka-configs.sh --zookeeper localhost:2181 --describe --entity-name <topic-
 
 
 ##3. API de Productor
+###3.1. Productor Basico
 - Ejecutar productor fire-and-forget y `kakfa-console-consumer.sh`
 - Ejecutar con broker abajo
 - Repetir prueba con productor síncrono.
 - Repetir prueba con configración de `acks=0` y `acks=all`
+
+###3.2. Productores Avanzados
 - Ejecutar productor con multiples particiones (tmux)
 - Prueba con skew de datos
 - Prueba con serialización
 
 ##4. API de Consumidor
+###4.1. Consumidor Básico
 - Ejecutar consumidor automatico
 - Configurar `enable.auto.commit=false` y ejecutar consumidor con `commitSync()`
 - Repetir prueba con `commitAsync( callback() )`
+
+###4.1. Consumidores Avanzados
 - Crear grupos de consumidores en threads
 - Prueba con deserialización
 
