@@ -43,17 +43,17 @@
 - Ejecutar `kafka-preferred-replica-election.sh` e inspeccionar el liderazgo ¿Qué conclusiones pueden sacar?
 - Repetir el ejercicio configurando 'auto.leader.rebalance.enable' en la configuración del broker.
 
-###2.3 Modificación de tópicos
+###2.4 Modificación de tópicos
 - como definir propiedades por tópico. 
 -modificarlas
 - como eliminarlas. 
 
-###2.4 Modificar cluster
+###2.5 Modificar cluster
 - Aumento de particiones 
 
-###2.5 Monitoreo
+###2.6 Monitoreo
 
-alt. 0 Checking consumer position
+alt 0. Checking consumer position
 
 alt 1. Kafka Manager.
 
