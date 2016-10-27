@@ -5,9 +5,9 @@
 - Inicio de Broker Kafka (editar configuración en `config/server.properties` y luego iniciar con `bin/kafka-server-start.sh config/server.properties`)
 
 ###1.2. Producir y consumir mensajes
-- Crear tópico X (usar `kafka-topics.sh` con la opción `--create --topic <nombre-topico> --zookeeper <zookeeper-url> --replication-factor 1 --partitions 1`)
+- Crear tópico X (usar `kafka-topics.sh` con la opción `--create --topic <nombre-topico> --zookeeper <zookeeper-url:zkport> --replication-factor 1 --partitions 1`)
 - Producir mensajes a X (usar `kafka-console-producer.sh --broker-list <broker1:port, broker2:port ... > --topic <topic-name>`)
-- Consumir mensajes desde X (usar `kafka-console-consumer.sh`)
+- Consumir mensajes desde X (usar `kafka-console-consumer.sh --zookeeper <zookeeper-url:zkport> --topic <topic-name>`)
 - Consumir desde el comienzo de X (`--from-beginning`)
 - Producir mensajes a tópico Y (sin crearlo anteriormente) ¿Qué ocurre?
 - Inspeccionar tópicos (usar `kafka-topics.sh` con la opción `--describe` o `--list`)
