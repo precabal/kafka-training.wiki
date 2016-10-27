@@ -6,7 +6,7 @@
 
 ###1.2. Producir y consumir mensajes
 - Crear tópico X (usar `kafka-topics.sh` con la opción `--create --topic <nombre-topico> --zookeeper <zookeeper-url> --replication-factor 1 --partitions 1`)
-- Producir mensajes a X (usar `kafka-console-producer.sh`)
+- Producir mensajes a X (usar `kafka-console-producer.sh --broker-list <broker1:port, broker2:port ... > --topic <topic-name>`)
 - Consumir mensajes desde X (usar `kafka-console-consumer.sh`)
 - Consumir desde el comienzo de X (`--from-beginning`)
 - Producir mensajes a tópico Y (sin crearlo anteriormente) ¿Qué ocurre?
