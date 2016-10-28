@@ -113,6 +113,9 @@
 
     `export KAFKA_MANAGER_HOME=/usr/local/kafka-manager`
 
+
+    finalmente, ejecutar los siguientes comandos:
+
     `source ~/.profile`
 
     `$KAFKA_MANAGER_HOME/bin/kafka-manager -Dhttp.port=9001`
