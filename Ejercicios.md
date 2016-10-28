@@ -94,7 +94,7 @@
 
     `sudo mv kafka-manager-1.3.1.8.zip /usr/local/`
 
-    (Install zip if the system doesn’t have zip installed)
+    (instalar zip si el sistema no lo tiene:)
 
     `sudo apt-get install zip`
 
@@ -106,7 +106,9 @@
     `nano ~/.profile`
 
     Agregar la siguiente linea abajo:
+
     …
+
     …
 
     `export KAFKA_MANAGER_HOME=/usr/local/kafka-manager`
