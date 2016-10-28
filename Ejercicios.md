@@ -34,7 +34,7 @@
 ###2.2 Modificación de tópicos (override al servidor)
 - modificar particiones:
 `bin/kafka-topics.sh --zookeeper zk_host:port/chroot --alter --topic <topic_name> --partitions 10`
--consultar propiedades
+- consultar propiedades 
 `bin/kafka-configs.sh --zookeeper localhost:2181 --describe --entity-name <topic-name> --entity-type topics`
 - modificar propiedades 
 `bin/kafka-topics.sh --zookeeper zk_host:port/chroot --alter --topic <topic_name> --config x=y` o `bin/kafka-configs.sh --zookeeper localhost:2181 --alter --entity-name <topic-name> --entity-type topics --add-config retention.ms=120000`
