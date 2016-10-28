@@ -19,6 +19,7 @@
 - Inspeccionar liderazgo (`kafka-topics.sh --zookeeper <zkurl:port> --describe --topic <topic-name>`)
 - Bajar al lider (`kill -9 <process number>`)
 - Re-inspeccionar liderazgo 
+- Reiniciar broker bajado en paso anterior
 - Rebalancear liderazgo (`kafka-reassign-partitions.sh --zookeeper <zkurl:port>`)
 
 ##2. Administración
@@ -82,6 +83,8 @@ bin/kafka-configs.sh --zookeeper localhost:2181 --describe --entity-name <topic-
     modificar archivo kafka-manager/conf/application.conf de modo que diga:
     
     `kafka-manager.zkhosts="localhost:2181"`
+
+    compilar:
 
     `sbt clean dist`
 
