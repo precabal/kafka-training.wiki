@@ -15,11 +15,11 @@
 - Producir mensajes a tópico Z (sin crearlo anteriormente). ¿Qué ocurre?
 
 ###1.3. Replicación de tópicos
-- Crear topico replicado y con dos particiones (`--replication-factor` > 1 `--partitions 2`)
+- Crear topico replicado y con dos particiones (`--replication-factor 2 --partitions 2`)
 - Inspeccionar liderazgo (`kafka-topics.sh --zookeeper <zkurl:port> --describe --topic <topic-name>`)
 - Bajar al lider (`kill -9 <process number>`)
 - Re-inspeccionar liderazgo 
-- Rebalancear liderazgo (`kafka-reassign-partitions.sh`)
+- Rebalancear liderazgo (`kafka-reassign-partitions.sh --zookeeper <zkurl:port>`)
 
 ##2. Administración
 
