@@ -16,9 +16,10 @@
 
 ###1.3. Replicación de tópicos
 - Crear topico replicado (`--replication-factor` > 1)
-- Inspeccionar liderazgo
+- Inspeccionar liderazgo (`kafka-topics.sh --zookeeper <zkurl:port> --describe --topic <topic-name>`)
 - Bajar al lider (`kill -9 <process number>`)
-- Re-inspeccionar liderazgo
+- Re-inspeccionar liderazgo 
+- Rebalancear liderazgo (`kafka-reassign-partitions.sh`)
 
 ##2. Administración
 
