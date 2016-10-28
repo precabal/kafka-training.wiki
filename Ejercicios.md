@@ -20,7 +20,7 @@
 - Bajar al lider (`kill -9 <process number>`)
 - Re-inspeccionar liderazgo 
 - Reiniciar broker bajado en paso anterior
-- Rebalancear liderazgo (`kafka-reassign-partitions.sh --zookeeper <zkurl:port>`)
+- Rebalancear liderazgo (`./kafka-preferred-replica-election.sh --zookeeper <zkurl:port>`)
 
 ##2. Administración
 
