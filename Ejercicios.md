@@ -90,6 +90,32 @@
 
     `sbt clean dist`
 
+    `cd /home/ubuntu/kafka-manager/target/universal/`
+
+    `sudo mv kafka-manager-1.3.1.8.zip /usr/local/`
+
+    (Install zip if the system doesn’t have zip installed)
+
+    `sudo apt-get install zip`
+
+    `unzip /usr/local/kafka-manager-1.3.0.4.zip -d .`
+
+    `sudo mv ./kafka-manager-* /usr/local/kafka-manager`
+
+
+    `nano ~/.profile`
+
+    Agregar la siguiente linea abajo:
+    …
+    …
+
+    `export KAFKA_MANAGER_HOME=/usr/local/kafka-manager`
+
+    `source ~/.profile`
+
+    `$KAFKA_MANAGER_HOME/bin/kafka-manager -Dhttp.port=9001`
+
+
 - alt C. [Kafka Offset Monitor](https://quantifind.com/KafkaOffsetMonitor/).
 
 
