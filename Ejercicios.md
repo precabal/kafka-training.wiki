@@ -76,6 +76,8 @@
 
     `git clone https://github.com/yahoo/kafka-manager.git`
 
+    `cd kafka-manager`
+
     `git fetch origin pull/282/head:0.10.0`
 
     `git checkout 0.10.0`
