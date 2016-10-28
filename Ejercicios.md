@@ -79,6 +79,11 @@ bin/kafka-configs.sh --zookeeper localhost:2181 --describe --entity-name <topic-
 
     `git checkout 0.10.0`
 
+    modificar archivo kafka-manager/conf/application.conf de modo que diga:
+    
+    `kafka-manager.zkhosts="localhost:2181"`
+
+    `sbt clean dist`
 
 - alt C. [Kafka Offset Monitor](https://quantifind.com/KafkaOffsetMonitor/).
 
