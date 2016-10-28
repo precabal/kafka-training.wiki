@@ -98,7 +98,7 @@
 
     `sudo apt-get install zip`
 
-    `unzip /usr/local/kafka-manager-1.3.0.4.zip -d .`
+    `unzip /usr/local/kafka-manager-1.3.1.8.zip -d .`
 
     `sudo mv ./kafka-manager-* /usr/local/kafka-manager`
 
